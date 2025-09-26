@@ -1,0 +1,29 @@
+.contact nav ul{
+  list-style: none;
+  color: rgb(25, 132, 226);
+  display: flex;
+  margin: 10px;
+  padding: 10px;
+  justify-content: space-between;
+  display: flex;
+}
+.contact nav ul a{
+    color: black;
+    text-decoration: none; 
+}
+body{
+    background-color: rgb(233, 81, 81);
+}
+.buy{
+    align-items: center;
+    text-align: center;
+    text-decoration: center;
+    font-size: 30px;
+}
+.ee{
+    align-items: center;
+    text-align: center;
+    text-decoration: center;
+    font-size: 12px;
+    border: 20px solid ;
+}

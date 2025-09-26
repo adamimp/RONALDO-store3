@@ -1,0 +1,49 @@
+.contact nav ul{
+  list-style: none;
+  color: rgb(25, 132, 226);
+  display: flex;
+  margin: 10px;
+  padding: 10px;
+  justify-content: space-between;
+  display: flex;
+}
+.contact nav ul a{
+    color: black;
+    text-decoration: none; 
+}
+img{
+        border: 10px solid ridge red;
+        border-radius: 20px;
+        width: 100%;}
+body{
+    background-color: green;
+}
+.op{
+    text-align: center;
+}
+.img{
+    h1{
+        color: rgb(188, 104, 104);
+    }
+    text-align: center;
+}
+.Arow{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 40px;
+}
+.social{
+   justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 40px;
+    margin-top: 15px;
+    margin: 30x 15;
+    color: beige;
+}
+.social :hover{
+    color: #fff ;
+    
+}
+

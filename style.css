@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+img{
+        border: 10px solid ridge red;
+        border-radius: 20px;
+        width: 100%;
+    }
+body{
+    background-color: darkgray;
+}
+
+.contact{
+    h1{
+        text-align: center;
+        align-items: center;
+        align-content: center;
+        color: #fff;
+    }
+    }
+p{
+    display: block;
+    align-items: center;
+    text-align: center;
+}
+.contact ul{
+  list-style: none;
+  color: rgb(25, 132, 226);
+  display: flex;
+  margin: 10px;
+  padding: 10px;
+  justify-content: space-between;
+}
+.contact ul a{
+    color: black;
+    text-decoration: none; 
+}
+.adam{
+    color: red;
+}
